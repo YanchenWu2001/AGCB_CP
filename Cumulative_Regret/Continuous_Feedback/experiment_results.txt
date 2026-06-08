@@ -1,0 +1,47 @@
+====================================================================================================
+REAL DATA EXPERIMENT RESULTS (Cumulative Regret)
+====================================================================================================
+
+Number of runs: 30
+
+====================================================================================================
+AVERAGE FINAL CUMULATIVE REGRET
+====================================================================================================
+
+Strategy                            Avg Final Regret
+----------------------------------------------------------------------------------------------------
+Adaptive Successive Elimination     106.23
+AdaptiveGroupingUCB                 107.24
+NeuralUCB                           107.60
+UCB (CF)                            109.86
+GPUCB                               120.52
+LinUCB                              137.53
+Successive Elimination (CF)         143.87
+Thompson Sampling                   145.02
+NeuralLinear                        146.11
+Linear Thompson Sampling            148.44
+Linear Successive Elimination       153.32
+Successive Elimination (Vanilla)    175.62
+epsilon-greedy                      177.37
+UCB (Vanilla)                       179.55
+
+====================================================================================================
+ALGORITHM RUNTIME STATISTICS
+====================================================================================================
+
+Algorithm                                Avg Time (s)
+----------------------------------------------------------------------------------------------------
+NeuralLinear                             154.40
+NeuralUCB                                127.31
+GPUCB                                    37.59
+Linear Thompson Sampling                 37.00
+LinUCB                                   29.48
+Linear Successive Elimination            25.42
+Thompson Sampling                        15.91
+epsilon-greedy                           13.11
+UCB (CF)                                 10.04
+Adaptive Successive Elimination          9.02
+AdaptiveGroupingUCB                      8.92
+UCB (Vanilla)                            8.82
+Successive Elimination (CF)              8.55
+Successive Elimination (Vanilla)         8.43

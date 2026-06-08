@@ -1,0 +1,2 @@
+# Adaptively Grouped Contextual Bandits (AGCB)
+This project reproduces the experimental code of Wu and Li (2026): "Adaptively Grouped Contextual Bandits for Heterogeneous Human-AI Decision Making with Conformal Prediction Sets" (to appear in *ICML 2026*). The data used originate from Straitouri and Gomez Rodriguez (2024): "Designing Decision Support Systems using Counterfactual Prediction Sets", in *Proceedings of the 41st International Conference on Machine Learning* (*ICML 2024*), PMLR, Volume 235, pp. 46722–46744.

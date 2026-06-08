@@ -1,0 +1,47 @@
+====================================================================================================
+REAL DATA EXPERIMENT RESULTS (Cumulative Regret)
+====================================================================================================
+
+Number of runs: 30
+
+====================================================================================================
+AVERAGE FINAL CUMULATIVE REGRET
+====================================================================================================
+
+Strategy                            Avg Final Regret
+----------------------------------------------------------------------------------------------------
+AdaptiveGroupingUCB                 75.93
+Adaptive Successive Elimination     93.87
+UCB (CF)                            93.97
+GPUCB                               94.50
+LinUCB                              113.33
+Successive Elimination (CF)         122.16
+NeuralLinear                        131.73
+UCB (Vanilla)                       150.23
+epsilon-greedy                      154.33
+Thompson Sampling                   156.70
+Linear Thompson Sampling            167.63
+NeuralUCB                           170.90
+Linear Successive Elimination       178.37
+Successive Elimination (Vanilla)    186.53
+
+====================================================================================================
+ALGORITHM RUNTIME STATISTICS
+====================================================================================================
+
+Algorithm                                Avg Time (s)
+----------------------------------------------------------------------------------------------------
+NeuralLinear                             159.08
+NeuralUCB                                146.69
+GPUCB                                    38.97
+Linear Thompson Sampling                 33.30
+LinUCB                                   28.50
+Linear Successive Elimination            23.90
+epsilon-greedy                           14.72
+Thompson Sampling                        13.54
+AdaptiveGroupingUCB                      9.95
+Adaptive Successive Elimination          9.84
+UCB (Vanilla)                            9.13
+Successive Elimination (CF)              8.95
+Successive Elimination (Vanilla)         8.93
+UCB (CF)                                 8.87

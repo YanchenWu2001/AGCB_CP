@@ -1,0 +1,28 @@
+====================================================================================================
+Pure Exploration Contextual Bandit Experiment Detailed Results (Real Data)
+Number of Experiments: 30
+====================================================================================================
+
+1. Strategy Average Performance Comparison
+================================================================================
+Strategy Name                       Average Reward Average Simple Regret
+--------------------------------------------------------------------------------
+AGCB-SH                             0.8728 0.1012
+Contextual-Gap Contextual           0.8654 0.1086
+BOED                                0.8579 0.1161
+TTTS-C                              0.8186 0.1554
+LinUCB-PE                           0.8028 0.1712
+Sequential Halving                  0.7687 0.2053
+
+================================================================================
+
+2. Algorithm Runtime Statistics
+================================================================================
+Algorithm Name                 Average Time(seconds)
+------------------------------------------------------------
+Contextual-Gap                 17.53
+TTTS-C                         16.48
+BOED                           15.37
+LinUCB-PE                      12.40
+AGCB-SH                        8.89
+Sequential Halving             3.51
